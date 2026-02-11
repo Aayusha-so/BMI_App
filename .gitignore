@@ -1,0 +1,8 @@
+.metadata
+.dart_tool
+build
+**/generated_plugin_registrant.*
+**/generated_plugins.cmake
+pubspec.lock
+.idea
+.vscode
